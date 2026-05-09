@@ -1,0 +1,1007 @@
+[2026-05-08T01:04:07.741Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\setup.js"}
+[2026-05-08T01:04:07.748Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\anime\\anime.js"}
+[2026-05-08T01:04:07.758Z] [INFO] ✅ balance chargée
+[2026-05-08T01:04:07.762Z] [INFO] ✅ balance chargée
+[2026-05-08T01:04:07.773Z] [INFO] ✅ buy chargée
+[2026-05-08T01:04:07.781Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\crime.ts"}
+[2026-05-08T01:04:07.785Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\daily.ts"}
+[2026-05-08T01:04:07.796Z] [INFO] ✅ gamble chargée
+[2026-05-08T01:04:07.800Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\inventory.ts"}
+[2026-05-08T01:04:07.809Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\leaderboard.ts"}
+[2026-05-08T01:04:07.815Z] [INFO] ✅ level chargée
+[2026-05-08T01:04:07.825Z] [INFO] ✅ pay chargée
+[2026-05-08T01:04:07.844Z] [INFO] ✅ rank chargée
+[2026-05-08T01:04:07.879Z] [INFO] ✅ rob chargée
+[2026-05-08T01:04:07.891Z] [INFO] ✅ sell chargée
+[2026-05-08T01:04:07.912Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\shop.ts"}
+[2026-05-08T01:04:07.918Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\work.ts"}
+[2026-05-08T01:04:07.927Z] [INFO] ✅ 8ball chargée
+[2026-05-08T01:04:07.930Z] [INFO] ✅ 8ball chargée
+[2026-05-08T01:04:07.939Z] [INFO] ✅ blackjack chargée
+[2026-05-08T01:04:07.947Z] [INFO] ✅ coinflip chargée
+[2026-05-08T01:04:07.949Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\dare.ts"}
+[2026-05-08T01:04:07.958Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\fact.ts"}
+[2026-05-08T01:04:07.962Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\giveaway.ts"}
+[2026-05-08T01:04:07.965Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\hangman.ts"}
+[2026-05-08T01:04:07.975Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\joke.ts"}
+[2026-05-08T01:04:07.980Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\meme.ts"}
+[2026-05-08T01:04:07.984Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\quote.ts"}
+[2026-05-08T01:04:07.993Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\reroll.ts"}
+[2026-05-08T01:04:07.999Z] [INFO] ✅ roulette chargée
+[2026-05-08T01:04:08.010Z] [INFO] ✅ rps chargée
+[2026-05-08T01:04:08.016Z] [INFO] ✅ slots chargée
+[2026-05-08T01:04:08.026Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\tictactoe.ts"}
+[2026-05-08T01:04:08.030Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\truth.ts"}
+[2026-05-08T01:04:08.034Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\wouldyourather.ts"}
+[2026-05-08T01:04:08.045Z] [INFO] ✅ avatar chargée
+[2026-05-08T01:04:08.056Z] [INFO] ✅ banner chargée
+[2026-05-08T01:04:08.060Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\botinfo.ts"}
+[2026-05-08T01:04:08.063Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\help.ts"}
+[2026-05-08T01:04:08.067Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\invite.ts"}
+[2026-05-08T01:04:08.074Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\ping.ts"}
+[2026-05-08T01:04:08.079Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\roles.ts"}
+[2026-05-08T01:04:08.082Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\serverinfo.ts"}
+[2026-05-08T01:04:08.089Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\support.ts"}
+[2026-05-08T01:04:08.096Z] [INFO] ✅ userinfo chargée
+[2026-05-08T01:04:08.105Z] [INFO] ✅ countdown chargée
+[2026-05-08T01:04:08.113Z] [INFO] ✅ remind chargée
+[2026-05-08T01:04:08.122Z] [INFO] ✅ timer chargée
+[2026-05-08T01:04:08.128Z] [INFO] ✅ ban chargée
+[2026-05-08T01:04:08.131Z] [INFO] ✅ ban chargée
+[2026-05-08T01:04:08.135Z] [INFO] ✅ clear chargée
+[2026-05-08T01:04:08.141Z] [INFO] ✅ clear chargée
+[2026-05-08T01:04:08.146Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T01:04:08.148Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T01:04:08.158Z] [INFO] ✅ kick chargée
+[2026-05-08T01:04:08.160Z] [INFO] ✅ kick chargée
+[2026-05-08T01:04:08.163Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\lock.js"}
+[2026-05-08T01:04:08.166Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\lock.ts"}
+[2026-05-08T01:04:08.176Z] [INFO] ✅ mute chargée
+[2026-05-08T01:04:08.178Z] [INFO] ✅ mute chargée
+[2026-05-08T01:04:08.183Z] [INFO] ✅ nick chargée
+[2026-05-08T01:04:08.190Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\nuke.js"}
+[2026-05-08T01:04:08.194Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\nuke.ts"}
+[2026-05-08T01:04:08.200Z] [INFO] ✅ roleadd chargée
+[2026-05-08T01:04:08.209Z] [INFO] ✅ roleremove chargée
+[2026-05-08T01:04:08.214Z] [INFO] ✅ slowmode chargée
+[2026-05-08T01:04:08.216Z] [INFO] ✅ slowmode chargée
+[2026-05-08T01:04:08.223Z] [INFO] ✅ unban chargée
+[2026-05-08T01:04:08.225Z] [INFO] ✅ unban chargée
+[2026-05-08T01:04:08.229Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\unlock.js"}
+[2026-05-08T01:04:08.232Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\unlock.ts"}
+[2026-05-08T01:04:08.241Z] [INFO] ✅ unmute chargée
+[2026-05-08T01:04:08.243Z] [INFO] ✅ unmute chargée
+[2026-05-08T01:04:08.248Z] [INFO] ✅ warn chargée
+[2026-05-08T01:04:08.249Z] [INFO] ✅ warn chargée
+[2026-05-08T01:04:08.256Z] [INFO] ✅ warnings chargée
+[2026-05-08T01:04:08.258Z] [INFO] ✅ warnings chargée
+[2026-05-08T01:04:08.264Z] [INFO] ✅ lyrics chargée
+[2026-05-08T01:04:08.275Z] [INFO] ✅ music chargée
+[2026-05-08T01:04:08.279Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\music\\nowplaying.ts"}
+[2026-05-08T01:04:08.282Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\music\\play.js"}
+[2026-05-08T01:04:08.291Z] [INFO] ✅ anime chargée
+[2026-05-08T01:04:08.297Z] [INFO] ✅ calculator chargée
+[2026-05-08T01:04:08.301Z] [INFO] ✅ crypto chargée
+[2026-05-08T01:04:08.306Z] [INFO] ✅ crypto chargée
+[2026-05-08T01:04:08.312Z] [INFO] ✅ image chargée
+[2026-05-08T01:04:08.316Z] [INFO] ✅ manga chargée
+[2026-05-08T01:04:08.325Z] [INFO] ✅ news chargée
+[2026-05-08T01:04:08.330Z] [INFO] ✅ profile chargée
+[2026-05-08T01:04:08.333Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\other\\setup.ts"}
+[2026-05-08T01:04:08.343Z] [INFO] ✅ translate chargée
+[2026-05-08T01:04:08.349Z] [INFO] ✅ weather chargée
+[2026-05-08T01:04:08.360Z] [INFO] ✅ afk chargée
+[2026-05-08T01:04:08.374Z] [INFO] ✅ confess chargée
+[2026-05-08T01:04:08.378Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\cry.ts"}
+[2026-05-08T01:04:08.382Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\divorce.ts"}
+[2026-05-08T01:04:08.389Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\editsnipe.ts"}
+[2026-05-08T01:04:08.393Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\hug.ts"}
+[2026-05-08T01:04:08.397Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\kiss.ts"}
+[2026-05-08T01:04:08.405Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\laugh.ts"}
+[2026-05-08T01:04:08.411Z] [INFO] ✅ marry chargée
+[2026-05-08T01:04:08.415Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\pat.ts"}
+[2026-05-08T01:04:08.423Z] [INFO] ✅ ship chargée
+[2026-05-08T01:04:08.428Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\slap.ts"}
+[2026-05-08T01:04:08.433Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\snipe.ts"}
+[2026-05-08T01:04:08.442Z] [INFO] ✅ suggest chargée
+[2026-05-08T01:04:08.448Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\tickets\\close.ts"}
+[2026-05-08T01:04:08.454Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\tickets\\ticket.ts"}
+[2026-05-08T01:04:08.457Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\avatar.js"}
+[2026-05-08T01:04:08.460Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\banner.js"}
+[2026-05-08T01:04:08.463Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\help.js"}
+[2026-05-08T01:04:08.465Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\invite.js"}
+[2026-05-08T01:04:08.474Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\roles.js"}
+[2026-05-08T01:04:08.477Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\serverinfo.js"}
+[2026-05-08T01:04:08.479Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\support.js"}
+[2026-05-08T01:04:08.482Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\userinfo.js"}
+[2026-05-08T01:04:08.485Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T01:04:08.490Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T01:04:09.515Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 49 commandes !
+[2026-05-08T01:06:05.016Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\setup.js"}
+[2026-05-08T01:06:05.021Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\anime\\anime.js"}
+[2026-05-08T01:06:05.026Z] [INFO] ✅ balance chargée
+[2026-05-08T01:06:05.030Z] [INFO] ✅ balance chargée
+[2026-05-08T01:06:05.037Z] [INFO] ✅ buy chargée
+[2026-05-08T01:06:05.068Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\crime.ts"}
+[2026-05-08T01:06:05.072Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\daily.ts"}
+[2026-05-08T01:06:05.075Z] [INFO] ✅ gamble chargée
+[2026-05-08T01:06:05.080Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\inventory.ts"}
+[2026-05-08T01:06:05.085Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\leaderboard.ts"}
+[2026-05-08T01:06:05.091Z] [INFO] ✅ level chargée
+[2026-05-08T01:06:05.099Z] [INFO] ✅ pay chargée
+[2026-05-08T01:06:05.103Z] [INFO] ✅ rank chargée
+[2026-05-08T01:06:05.108Z] [INFO] ✅ rob chargée
+[2026-05-08T01:06:05.115Z] [INFO] ✅ sell chargée
+[2026-05-08T01:06:05.119Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\shop.ts"}
+[2026-05-08T01:06:05.123Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\economy\\work.ts"}
+[2026-05-08T01:06:05.128Z] [INFO] ✅ 8ball chargée
+[2026-05-08T01:06:05.132Z] [INFO] ✅ 8ball chargée
+[2026-05-08T01:06:05.137Z] [INFO] ✅ blackjack chargée
+[2026-05-08T01:06:05.141Z] [INFO] ✅ coinflip chargée
+[2026-05-08T01:06:05.144Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\dare.ts"}
+[2026-05-08T01:06:05.151Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\fact.ts"}
+[2026-05-08T01:06:05.155Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\giveaway.ts"}
+[2026-05-08T01:06:05.161Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\hangman.ts"}
+[2026-05-08T01:06:05.167Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\joke.ts"}
+[2026-05-08T01:06:05.172Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\meme.ts"}
+[2026-05-08T01:06:05.175Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\quote.ts"}
+[2026-05-08T01:06:05.182Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\reroll.ts"}
+[2026-05-08T01:06:05.187Z] [INFO] ✅ roulette chargée
+[2026-05-08T01:06:05.192Z] [INFO] ✅ rps chargée
+[2026-05-08T01:06:05.197Z] [INFO] ✅ slots chargée
+[2026-05-08T01:06:05.202Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\tictactoe.ts"}
+[2026-05-08T01:06:05.205Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\truth.ts"}
+[2026-05-08T01:06:05.208Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\fun\\wouldyourather.ts"}
+[2026-05-08T01:06:05.214Z] [INFO] ✅ avatar chargée
+[2026-05-08T01:06:05.219Z] [INFO] ✅ banner chargée
+[2026-05-08T01:06:05.223Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\botinfo.ts"}
+[2026-05-08T01:06:05.226Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\help.ts"}
+[2026-05-08T01:06:05.232Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\invite.ts"}
+[2026-05-08T01:06:05.236Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\ping.ts"}
+[2026-05-08T01:06:05.240Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\roles.ts"}
+[2026-05-08T01:06:05.243Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\serverinfo.ts"}
+[2026-05-08T01:06:05.249Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\general\\support.ts"}
+[2026-05-08T01:06:05.254Z] [INFO] ✅ userinfo chargée
+[2026-05-08T01:06:05.258Z] [INFO] ✅ countdown chargée
+[2026-05-08T01:06:05.264Z] [INFO] ✅ remind chargée
+[2026-05-08T01:06:05.269Z] [INFO] ✅ timer chargée
+[2026-05-08T01:06:05.272Z] [INFO] ✅ ban chargée
+[2026-05-08T01:06:05.274Z] [INFO] ✅ ban chargée
+[2026-05-08T01:06:05.276Z] [INFO] ✅ clear chargée
+[2026-05-08T01:06:05.277Z] [INFO] ✅ clear chargée
+[2026-05-08T01:06:05.283Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T01:06:05.285Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T01:06:05.289Z] [INFO] ✅ kick chargée
+[2026-05-08T01:06:05.293Z] [INFO] ✅ kick chargée
+[2026-05-08T01:06:05.301Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\lock.js"}
+[2026-05-08T01:06:05.304Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\lock.ts"}
+[2026-05-08T01:06:05.308Z] [INFO] ✅ mute chargée
+[2026-05-08T01:06:05.310Z] [INFO] ✅ mute chargée
+[2026-05-08T01:06:05.315Z] [INFO] ✅ nick chargée
+[2026-05-08T01:06:05.318Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\nuke.js"}
+[2026-05-08T01:06:05.322Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\nuke.ts"}
+[2026-05-08T01:06:05.326Z] [INFO] ✅ roleadd chargée
+[2026-05-08T01:06:05.332Z] [INFO] ✅ roleremove chargée
+[2026-05-08T01:06:05.335Z] [INFO] ✅ slowmode chargée
+[2026-05-08T01:06:05.336Z] [INFO] ✅ slowmode chargée
+[2026-05-08T01:06:05.340Z] [INFO] ✅ unban chargée
+[2026-05-08T01:06:05.342Z] [INFO] ✅ unban chargée
+[2026-05-08T01:06:05.344Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\unlock.js"}
+[2026-05-08T01:06:05.349Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\moderation\\unlock.ts"}
+[2026-05-08T01:06:05.352Z] [INFO] ✅ unmute chargée
+[2026-05-08T01:06:05.354Z] [INFO] ✅ unmute chargée
+[2026-05-08T01:06:05.357Z] [INFO] ✅ warn chargée
+[2026-05-08T01:06:05.360Z] [INFO] ✅ warn chargée
+[2026-05-08T01:06:05.362Z] [INFO] ✅ warnings chargée
+[2026-05-08T01:06:05.366Z] [INFO] ✅ warnings chargée
+[2026-05-08T01:06:05.373Z] [INFO] ✅ lyrics chargée
+[2026-05-08T01:06:05.381Z] [INFO] ✅ music chargée
+[2026-05-08T01:06:05.387Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\music\\nowplaying.ts"}
+[2026-05-08T01:06:05.391Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\music\\play.js"}
+[2026-05-08T01:06:05.398Z] [INFO] ✅ anime chargée
+[2026-05-08T01:06:05.403Z] [INFO] ✅ calculator chargée
+[2026-05-08T01:06:05.405Z] [INFO] ✅ crypto chargée
+[2026-05-08T01:06:05.407Z] [INFO] ✅ crypto chargée
+[2026-05-08T01:06:05.410Z] [INFO] ✅ image chargée
+[2026-05-08T01:06:05.418Z] [INFO] ✅ manga chargée
+[2026-05-08T01:06:05.423Z] [INFO] ✅ news chargée
+[2026-05-08T01:06:05.426Z] [INFO] ✅ profile chargée
+[2026-05-08T01:06:05.433Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\other\\setup.ts"}
+[2026-05-08T01:06:05.438Z] [INFO] ✅ translate chargée
+[2026-05-08T01:06:05.441Z] [INFO] ✅ weather chargée
+[2026-05-08T01:06:05.448Z] [INFO] ✅ afk chargée
+[2026-05-08T01:06:05.452Z] [INFO] ✅ confess chargée
+[2026-05-08T01:06:05.455Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\cry.ts"}
+[2026-05-08T01:06:05.458Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\divorce.ts"}
+[2026-05-08T01:06:05.466Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\editsnipe.ts"}
+[2026-05-08T01:06:05.471Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\hug.ts"}
+[2026-05-08T01:06:05.474Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\kiss.ts"}
+[2026-05-08T01:06:05.480Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\laugh.ts"}
+[2026-05-08T01:06:05.484Z] [INFO] ✅ marry chargée
+[2026-05-08T01:06:05.487Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\pat.ts"}
+[2026-05-08T01:06:05.492Z] [INFO] ✅ ship chargée
+[2026-05-08T01:06:05.498Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\slap.ts"}
+[2026-05-08T01:06:05.501Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\social\\snipe.ts"}
+[2026-05-08T01:06:05.505Z] [INFO] ✅ suggest chargée
+[2026-05-08T01:06:05.508Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\tickets\\close.ts"}
+[2026-05-08T01:06:05.514Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\tickets\\ticket.ts"}
+[2026-05-08T01:06:05.517Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\avatar.js"}
+[2026-05-08T01:06:05.519Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\banner.js"}
+[2026-05-08T01:06:05.521Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\help.js"}
+[2026-05-08T01:06:05.524Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\invite.js"}
+[2026-05-08T01:06:05.528Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\roles.js"}
+[2026-05-08T01:06:05.532Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\serverinfo.js"}
+[2026-05-08T01:06:05.534Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\support.js"}
+[2026-05-08T01:06:05.535Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\userinfo.js"}
+[2026-05-08T01:06:05.538Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T01:06:05.540Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T01:06:06.477Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 49 commandes !
+[2026-05-08T02:00:16.255Z] [INFO] ✅ balance chargée
+[2026-05-08T02:00:16.273Z] [INFO] ✅ buy chargée
+[2026-05-08T02:00:16.288Z] [INFO] ✅ crime chargée
+[2026-05-08T02:00:16.301Z] [INFO] ✅ daily chargée
+[2026-05-08T02:00:16.309Z] [INFO] ✅ gamble chargée
+[2026-05-08T02:00:16.322Z] [INFO] ✅ inventory chargée
+[2026-05-08T02:00:16.333Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T02:00:16.341Z] [INFO] ✅ level chargée
+[2026-05-08T02:00:16.351Z] [INFO] ✅ pay chargée
+[2026-05-08T02:00:16.359Z] [INFO] ✅ rank chargée
+[2026-05-08T02:00:16.370Z] [INFO] ✅ rob chargée
+[2026-05-08T02:00:16.376Z] [INFO] ✅ sell chargée
+[2026-05-08T02:00:16.391Z] [INFO] ✅ shop chargée
+[2026-05-08T02:00:16.407Z] [INFO] ✅ work chargée
+[2026-05-08T02:00:16.419Z] [INFO] ✅ 8ball chargée
+[2026-05-08T02:00:16.425Z] [INFO] ✅ blackjack chargée
+[2026-05-08T02:00:16.437Z] [INFO] ✅ coinflip chargée
+[2026-05-08T02:00:16.450Z] [INFO] ✅ dare chargée
+[2026-05-08T02:00:16.464Z] [INFO] ✅ fact chargée
+[2026-05-08T02:00:16.477Z] [INFO] ✅ giveaway chargée
+[2026-05-08T02:00:16.491Z] [INFO] ✅ hangman chargée
+[2026-05-08T02:00:16.503Z] [INFO] ✅ joke chargée
+[2026-05-08T02:00:16.510Z] [INFO] ✅ meme chargée
+[2026-05-08T02:00:16.523Z] [INFO] ✅ quote chargée
+[2026-05-08T02:00:16.535Z] [INFO] ✅ reroll chargée
+[2026-05-08T02:00:16.540Z] [INFO] ✅ roulette chargée
+[2026-05-08T02:00:16.551Z] [INFO] ✅ rps chargée
+[2026-05-08T02:00:16.559Z] [INFO] ✅ slots chargée
+[2026-05-08T02:00:16.568Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T02:00:16.576Z] [INFO] ✅ truth chargée
+[2026-05-08T02:00:16.590Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T02:00:16.599Z] [INFO] ✅ avatar chargée
+[2026-05-08T02:00:16.604Z] [INFO] ✅ banner chargée
+[2026-05-08T02:00:16.614Z] [INFO] ✅ botinfo chargée
+[2026-05-08T02:00:16.622Z] [INFO] ✅ help chargée
+[2026-05-08T02:00:16.635Z] [INFO] ✅ invite chargée
+[2026-05-08T02:00:16.647Z] [INFO] ✅ ping chargée
+[2026-05-08T02:00:16.656Z] [INFO] ✅ roles chargée
+[2026-05-08T02:00:16.670Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T02:00:16.677Z] [INFO] ✅ support chargée
+[2026-05-08T02:00:16.685Z] [INFO] ✅ userinfo chargée
+[2026-05-08T02:00:16.695Z] [INFO] ✅ countdown chargée
+[2026-05-08T02:00:16.705Z] [INFO] ✅ remind chargée
+[2026-05-08T02:00:16.712Z] [INFO] ✅ timer chargée
+[2026-05-08T02:00:16.722Z] [INFO] ✅ ban chargée
+[2026-05-08T02:00:16.727Z] [INFO] ✅ clear chargée
+[2026-05-08T02:00:16.735Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T02:00:16.740Z] [INFO] ✅ kick chargée
+[2026-05-08T02:00:16.752Z] [INFO] ✅ lock chargée
+[2026-05-08T02:00:16.759Z] [INFO] ✅ mute chargée
+[2026-05-08T02:00:16.769Z] [INFO] ✅ nick chargée
+[2026-05-08T02:00:16.775Z] [INFO] ✅ nuke chargée
+[2026-05-08T02:00:16.785Z] [INFO] ✅ roleadd chargée
+[2026-05-08T02:00:16.792Z] [INFO] ✅ roleremove chargée
+[2026-05-08T02:00:16.803Z] [INFO] ✅ slowmode chargée
+[2026-05-08T02:00:16.808Z] [INFO] ✅ unban chargée
+[2026-05-08T02:00:16.820Z] [INFO] ✅ unlock chargée
+[2026-05-08T02:00:16.825Z] [INFO] ✅ unmute chargée
+[2026-05-08T02:00:16.833Z] [INFO] ✅ warn chargée
+[2026-05-08T02:00:16.838Z] [INFO] ✅ warnings chargée
+[2026-05-08T02:00:16.846Z] [INFO] ✅ lyrics chargée
+[2026-05-08T02:00:16.854Z] [INFO] ✅ music chargée
+[2026-05-08T02:00:16.866Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T02:00:16.872Z] [INFO] ✅ anime chargée
+[2026-05-08T02:00:16.880Z] [INFO] ✅ calculator chargée
+[2026-05-08T02:00:16.889Z] [INFO] ✅ crypto chargée
+[2026-05-08T02:00:16.899Z] [INFO] ✅ image chargée
+[2026-05-08T02:00:16.904Z] [INFO] ✅ manga chargée
+[2026-05-08T02:00:16.915Z] [INFO] ✅ news chargée
+[2026-05-08T02:00:16.923Z] [INFO] ✅ profile chargée
+[2026-05-08T02:00:16.936Z] [INFO] ✅ setup chargée
+[2026-05-08T02:00:16.941Z] [INFO] ✅ translate chargée
+[2026-05-08T02:00:16.949Z] [INFO] ✅ weather chargée
+[2026-05-08T02:00:16.958Z] [INFO] ✅ afk chargée
+[2026-05-08T02:00:16.969Z] [INFO] ✅ confess chargée
+[2026-05-08T02:00:16.975Z] [INFO] ✅ cry chargée
+[2026-05-08T02:00:16.989Z] [INFO] ✅ divorce chargée
+[2026-05-08T02:00:17.000Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T02:00:17.006Z] [INFO] ✅ hug chargée
+[2026-05-08T02:00:17.018Z] [INFO] ✅ kiss chargée
+[2026-05-08T02:00:17.024Z] [INFO] ✅ laugh chargée
+[2026-05-08T02:00:17.032Z] [INFO] ✅ marry chargée
+[2026-05-08T02:00:17.040Z] [INFO] ✅ pat chargée
+[2026-05-08T02:00:17.049Z] [INFO] ✅ ship chargée
+[2026-05-08T02:00:17.056Z] [INFO] ✅ slap chargée
+[2026-05-08T02:00:17.071Z] [INFO] ✅ snipe chargée
+[2026-05-08T02:00:17.076Z] [INFO] ✅ suggest chargée
+[2026-05-08T02:00:17.089Z] [INFO] ✅ close chargée
+[2026-05-08T02:00:17.101Z] [INFO] ✅ ticket chargée
+[2026-05-08T02:00:17.106Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T02:00:17.108Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T02:00:18.039Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-08T02:02:41.679Z] [INFO] ✅ balance chargée
+[2026-05-08T02:02:41.698Z] [INFO] ✅ buy chargée
+[2026-05-08T02:02:41.709Z] [INFO] ✅ crime chargée
+[2026-05-08T02:02:41.716Z] [INFO] ✅ daily chargée
+[2026-05-08T02:02:41.731Z] [INFO] ✅ gamble chargée
+[2026-05-08T02:02:41.742Z] [INFO] ✅ inventory chargée
+[2026-05-08T02:02:41.751Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T02:02:41.764Z] [INFO] ✅ level chargée
+[2026-05-08T02:02:41.781Z] [INFO] ✅ pay chargée
+[2026-05-08T02:02:41.791Z] [INFO] ✅ rank chargée
+[2026-05-08T02:02:41.799Z] [INFO] ✅ rob chargée
+[2026-05-08T02:02:41.821Z] [INFO] ✅ sell chargée
+[2026-05-08T02:02:41.827Z] [INFO] ✅ shop chargée
+[2026-05-08T02:02:41.838Z] [INFO] ✅ work chargée
+[2026-05-08T02:02:41.848Z] [INFO] ✅ 8ball chargée
+[2026-05-08T02:02:41.857Z] [INFO] ✅ blackjack chargée
+[2026-05-08T02:02:41.866Z] [INFO] ✅ coinflip chargée
+[2026-05-08T02:02:41.874Z] [INFO] ✅ dare chargée
+[2026-05-08T02:02:41.884Z] [INFO] ✅ fact chargée
+[2026-05-08T02:02:41.892Z] [INFO] ✅ giveaway chargée
+[2026-05-08T02:02:41.900Z] [INFO] ✅ hangman chargée
+[2026-05-08T02:02:41.908Z] [INFO] ✅ joke chargée
+[2026-05-08T02:02:41.917Z] [INFO] ✅ meme chargée
+[2026-05-08T02:02:41.927Z] [INFO] ✅ quote chargée
+[2026-05-08T02:02:41.936Z] [INFO] ✅ reroll chargée
+[2026-05-08T02:02:41.943Z] [INFO] ✅ roulette chargée
+[2026-05-08T02:02:41.953Z] [INFO] ✅ rps chargée
+[2026-05-08T02:02:41.961Z] [INFO] ✅ slots chargée
+[2026-05-08T02:02:41.969Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T02:02:41.975Z] [INFO] ✅ truth chargée
+[2026-05-08T02:02:41.985Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T02:02:41.995Z] [INFO] ✅ avatar chargée
+[2026-05-08T02:02:42.004Z] [INFO] ✅ banner chargée
+[2026-05-08T02:02:42.012Z] [INFO] ✅ botinfo chargée
+[2026-05-08T02:02:42.020Z] [INFO] ✅ help chargée
+[2026-05-08T02:02:42.026Z] [INFO] ✅ invite chargée
+[2026-05-08T02:02:42.035Z] [INFO] ✅ ping chargée
+[2026-05-08T02:02:42.048Z] [INFO] ✅ roles chargée
+[2026-05-08T02:02:42.057Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T02:02:42.065Z] [INFO] ✅ support chargée
+[2026-05-08T02:02:42.073Z] [INFO] ✅ userinfo chargée
+[2026-05-08T02:02:42.080Z] [INFO] ✅ countdown chargée
+[2026-05-08T02:02:42.089Z] [INFO] ✅ remind chargée
+[2026-05-08T02:02:42.097Z] [INFO] ✅ timer chargée
+[2026-05-08T02:02:42.105Z] [INFO] ✅ ban chargée
+[2026-05-08T02:02:42.116Z] [INFO] ✅ clear chargée
+[2026-05-08T02:02:42.125Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T02:02:42.136Z] [INFO] ✅ kick chargée
+[2026-05-08T02:02:42.144Z] [INFO] ✅ lock chargée
+[2026-05-08T02:02:42.151Z] [INFO] ✅ mute chargée
+[2026-05-08T02:02:42.163Z] [INFO] ✅ nick chargée
+[2026-05-08T02:02:42.173Z] [INFO] ✅ nuke chargée
+[2026-05-08T02:02:42.185Z] [INFO] ✅ roleadd chargée
+[2026-05-08T02:02:42.197Z] [INFO] ✅ roleremove chargée
+[2026-05-08T02:02:42.206Z] [INFO] ✅ slowmode chargée
+[2026-05-08T02:02:42.216Z] [INFO] ✅ unban chargée
+[2026-05-08T02:02:42.224Z] [INFO] ✅ unlock chargée
+[2026-05-08T02:02:42.233Z] [INFO] ✅ unmute chargée
+[2026-05-08T02:02:42.239Z] [INFO] ✅ warn chargée
+[2026-05-08T02:02:42.247Z] [INFO] ✅ warnings chargée
+[2026-05-08T02:02:42.259Z] [INFO] ✅ lyrics chargée
+[2026-05-08T02:02:42.268Z] [INFO] ✅ music chargée
+[2026-05-08T02:02:42.274Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T02:02:42.284Z] [INFO] ✅ anime chargée
+[2026-05-08T02:02:42.292Z] [INFO] ✅ calculator chargée
+[2026-05-08T02:02:42.302Z] [INFO] ✅ crypto chargée
+[2026-05-08T02:02:42.313Z] [INFO] ✅ image chargée
+[2026-05-08T02:02:42.325Z] [INFO] ✅ manga chargée
+[2026-05-08T02:02:42.334Z] [INFO] ✅ news chargée
+[2026-05-08T02:02:42.343Z] [INFO] ✅ profile chargée
+[2026-05-08T02:02:42.355Z] [INFO] ✅ setup chargée
+[2026-05-08T02:02:42.362Z] [INFO] ✅ translate chargée
+[2026-05-08T02:02:42.369Z] [INFO] ✅ weather chargée
+[2026-05-08T02:02:42.376Z] [INFO] ✅ afk chargée
+[2026-05-08T02:02:42.385Z] [INFO] ✅ confess chargée
+[2026-05-08T02:02:42.392Z] [INFO] ✅ cry chargée
+[2026-05-08T02:02:42.404Z] [INFO] ✅ divorce chargée
+[2026-05-08T02:02:42.413Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T02:02:42.420Z] [INFO] ✅ hug chargée
+[2026-05-08T02:02:42.425Z] [INFO] ✅ kiss chargée
+[2026-05-08T02:02:42.435Z] [INFO] ✅ laugh chargée
+[2026-05-08T02:02:42.441Z] [INFO] ✅ marry chargée
+[2026-05-08T02:02:42.456Z] [INFO] ✅ pat chargée
+[2026-05-08T02:02:42.467Z] [INFO] ✅ ship chargée
+[2026-05-08T02:02:42.473Z] [INFO] ✅ slap chargée
+[2026-05-08T02:02:42.481Z] [INFO] ✅ snipe chargée
+[2026-05-08T02:02:42.490Z] [INFO] ✅ suggest chargée
+[2026-05-08T02:02:42.498Z] [INFO] ✅ close chargée
+[2026-05-08T02:02:42.507Z] [INFO] ✅ ticket chargée
+[2026-05-08T02:02:42.516Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T02:02:42.522Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T02:02:43.736Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-08T02:06:34.219Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-08T02:06:34.231Z] [INFO] ✅ balance chargée
+[2026-05-08T02:06:34.238Z] [INFO] ✅ buy chargée
+[2026-05-08T02:06:34.248Z] [INFO] ✅ crime chargée
+[2026-05-08T02:06:34.260Z] [INFO] ✅ daily chargée
+[2026-05-08T02:06:34.269Z] [INFO] ✅ gamble chargée
+[2026-05-08T02:06:34.299Z] [INFO] ✅ inventory chargée
+[2026-05-08T02:06:34.333Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T02:06:34.342Z] [INFO] ✅ level chargée
+[2026-05-08T02:06:34.359Z] [INFO] ✅ pay chargée
+[2026-05-08T02:06:34.372Z] [INFO] ✅ rank chargée
+[2026-05-08T02:06:34.383Z] [INFO] ✅ rob chargée
+[2026-05-08T02:06:34.398Z] [INFO] ✅ sell chargée
+[2026-05-08T02:06:34.407Z] [INFO] ✅ shop chargée
+[2026-05-08T02:06:34.420Z] [INFO] ✅ work chargée
+[2026-05-08T02:06:34.435Z] [INFO] ✅ 8ball chargée
+[2026-05-08T02:06:34.450Z] [INFO] ✅ blackjack chargée
+[2026-05-08T02:06:34.465Z] [INFO] ✅ coinflip chargée
+[2026-05-08T02:06:34.493Z] [INFO] ✅ dare chargée
+[2026-05-08T02:06:34.503Z] [INFO] ✅ fact chargée
+[2026-05-08T02:06:34.513Z] [INFO] ✅ giveaway chargée
+[2026-05-08T02:06:34.524Z] [INFO] ✅ hangman chargée
+[2026-05-08T02:06:34.531Z] [INFO] ✅ joke chargée
+[2026-05-08T02:06:34.541Z] [INFO] ✅ meme chargée
+[2026-05-08T02:06:34.552Z] [INFO] ✅ quote chargée
+[2026-05-08T02:06:34.569Z] [INFO] ✅ reroll chargée
+[2026-05-08T02:06:34.578Z] [INFO] ✅ roulette chargée
+[2026-05-08T02:06:34.593Z] [INFO] ✅ rps chargée
+[2026-05-08T02:06:34.603Z] [INFO] ✅ slots chargée
+[2026-05-08T02:06:34.615Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T02:06:34.635Z] [INFO] ✅ truth chargée
+[2026-05-08T02:06:34.645Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T02:06:34.652Z] [INFO] ✅ avatar chargée
+[2026-05-08T02:06:34.662Z] [INFO] ✅ banner chargée
+[2026-05-08T02:06:34.668Z] [INFO] ✅ botinfo chargée
+[2026-05-08T02:06:34.676Z] [INFO] ✅ help chargée
+[2026-05-08T02:06:34.683Z] [INFO] ✅ invite chargée
+[2026-05-08T02:06:34.694Z] [INFO] ✅ ping chargée
+[2026-05-08T02:06:34.702Z] [INFO] ✅ roles chargée
+[2026-05-08T02:06:34.709Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T02:06:34.717Z] [INFO] ✅ support chargée
+[2026-05-08T02:06:34.724Z] [INFO] ✅ userinfo chargée
+[2026-05-08T02:06:34.732Z] [INFO] ✅ countdown chargée
+[2026-05-08T02:06:34.739Z] [INFO] ✅ remind chargée
+[2026-05-08T02:06:34.748Z] [INFO] ✅ timer chargée
+[2026-05-08T02:06:34.756Z] [INFO] ✅ ban chargée
+[2026-05-08T02:06:34.765Z] [INFO] ✅ clear chargée
+[2026-05-08T02:06:34.771Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T02:06:34.781Z] [INFO] ✅ kick chargée
+[2026-05-08T02:06:34.787Z] [INFO] ✅ lock chargée
+[2026-05-08T02:06:34.799Z] [INFO] ✅ mute chargée
+[2026-05-08T02:06:34.804Z] [INFO] ✅ nick chargée
+[2026-05-08T02:06:34.815Z] [INFO] ✅ nuke chargée
+[2026-05-08T02:06:34.826Z] [INFO] ✅ roleadd chargée
+[2026-05-08T02:06:34.834Z] [INFO] ✅ roleremove chargée
+[2026-05-08T02:06:34.839Z] [INFO] ✅ slowmode chargée
+[2026-05-08T02:06:34.848Z] [INFO] ✅ unban chargée
+[2026-05-08T02:06:34.856Z] [INFO] ✅ unlock chargée
+[2026-05-08T02:06:34.864Z] [INFO] ✅ unmute chargée
+[2026-05-08T02:06:34.870Z] [INFO] ✅ warn chargée
+[2026-05-08T02:06:34.881Z] [INFO] ✅ warnings chargée
+[2026-05-08T02:06:34.887Z] [INFO] ✅ lyrics chargée
+[2026-05-08T02:06:34.897Z] [INFO] ✅ music chargée
+[2026-05-08T02:06:34.903Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T02:06:34.914Z] [INFO] ✅ anime chargée
+[2026-05-08T02:06:34.919Z] [INFO] ✅ calculator chargée
+[2026-05-08T02:06:34.930Z] [INFO] ✅ crypto chargée
+[2026-05-08T02:06:34.936Z] [INFO] ✅ image chargée
+[2026-05-08T02:06:34.945Z] [INFO] ✅ manga chargée
+[2026-05-08T02:06:34.950Z] [INFO] ✅ news chargée
+[2026-05-08T02:06:34.961Z] [INFO] ✅ profile chargée
+[2026-05-08T02:06:34.968Z] [INFO] ✅ setup chargée
+[2026-05-08T02:06:34.975Z] [INFO] ✅ translate chargée
+[2026-05-08T02:06:34.981Z] [INFO] ✅ weather chargée
+[2026-05-08T02:06:34.988Z] [INFO] ✅ afk chargée
+[2026-05-08T02:06:34.997Z] [INFO] ✅ confess chargée
+[2026-05-08T02:06:35.003Z] [INFO] ✅ cry chargée
+[2026-05-08T02:06:35.011Z] [INFO] ✅ divorce chargée
+[2026-05-08T02:06:35.017Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T02:06:35.028Z] [INFO] ✅ hug chargée
+[2026-05-08T02:06:35.034Z] [INFO] ✅ kiss chargée
+[2026-05-08T02:06:35.041Z] [INFO] ✅ laugh chargée
+[2026-05-08T02:06:35.049Z] [INFO] ✅ marry chargée
+[2026-05-08T02:06:35.055Z] [INFO] ✅ pat chargée
+[2026-05-08T02:06:35.065Z] [INFO] ✅ ship chargée
+[2026-05-08T02:06:35.070Z] [INFO] ✅ slap chargée
+[2026-05-08T02:06:35.078Z] [INFO] ✅ snipe chargée
+[2026-05-08T02:06:35.083Z] [INFO] ✅ suggest chargée
+[2026-05-08T02:06:35.089Z] [INFO] ✅ close chargée
+[2026-05-08T02:06:35.098Z] [INFO] ✅ ticket chargée
+[2026-05-08T02:06:35.104Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T02:06:35.110Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T02:06:35.902Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-08T02:44:35.453Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-08T02:44:35.467Z] [INFO] ✅ balance chargée
+[2026-05-08T02:44:35.475Z] [INFO] ✅ buy chargée
+[2026-05-08T02:44:35.481Z] [INFO] ✅ crime chargée
+[2026-05-08T02:44:35.486Z] [INFO] ✅ daily chargée
+[2026-05-08T02:44:35.492Z] [INFO] ✅ gamble chargée
+[2026-05-08T02:44:35.498Z] [INFO] ✅ inventory chargée
+[2026-05-08T02:44:35.504Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T02:44:35.510Z] [INFO] ✅ level chargée
+[2026-05-08T02:44:35.516Z] [INFO] ✅ pay chargée
+[2026-05-08T02:44:35.522Z] [INFO] ✅ rank chargée
+[2026-05-08T02:44:35.528Z] [INFO] ✅ rob chargée
+[2026-05-08T02:44:35.535Z] [INFO] ✅ sell chargée
+[2026-05-08T02:44:35.540Z] [INFO] ✅ shop chargée
+[2026-05-08T02:44:35.546Z] [INFO] ✅ work chargée
+[2026-05-08T02:44:35.553Z] [INFO] ✅ 8ball chargée
+[2026-05-08T02:44:35.558Z] [INFO] ✅ blackjack chargée
+[2026-05-08T02:44:35.564Z] [INFO] ✅ coinflip chargée
+[2026-05-08T02:44:35.569Z] [INFO] ✅ dare chargée
+[2026-05-08T02:44:35.573Z] [INFO] ✅ fact chargée
+[2026-05-08T02:44:35.577Z] [INFO] ✅ giveaway chargée
+[2026-05-08T02:44:35.582Z] [INFO] ✅ hangman chargée
+[2026-05-08T02:44:35.587Z] [INFO] ✅ joke chargée
+[2026-05-08T02:44:35.591Z] [INFO] ✅ meme chargée
+[2026-05-08T02:44:35.596Z] [INFO] ✅ quote chargée
+[2026-05-08T02:44:35.602Z] [INFO] ✅ reroll chargée
+[2026-05-08T02:44:35.606Z] [INFO] ✅ roulette chargée
+[2026-05-08T02:44:35.612Z] [INFO] ✅ rps chargée
+[2026-05-08T02:44:35.618Z] [INFO] ✅ slots chargée
+[2026-05-08T02:44:35.623Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T02:44:35.627Z] [INFO] ✅ truth chargée
+[2026-05-08T02:44:35.634Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T02:44:35.639Z] [INFO] ✅ avatar chargée
+[2026-05-08T02:44:35.644Z] [INFO] ✅ banner chargée
+[2026-05-08T02:44:35.649Z] [INFO] ✅ botinfo chargée
+[2026-05-08T02:44:35.654Z] [INFO] ✅ help chargée
+[2026-05-08T02:44:35.658Z] [INFO] ✅ invite chargée
+[2026-05-08T02:44:35.664Z] [INFO] ✅ ping chargée
+[2026-05-08T02:44:35.668Z] [INFO] ✅ roles chargée
+[2026-05-08T02:44:35.672Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T02:44:35.678Z] [INFO] ✅ support chargée
+[2026-05-08T02:44:35.683Z] [INFO] ✅ userinfo chargée
+[2026-05-08T02:44:35.688Z] [INFO] ✅ countdown chargée
+[2026-05-08T02:44:35.692Z] [INFO] ✅ remind chargée
+[2026-05-08T02:44:35.703Z] [INFO] ✅ timer chargée
+[2026-05-08T02:44:35.710Z] [INFO] ✅ ban chargée
+[2026-05-08T02:44:35.716Z] [INFO] ✅ clear chargée
+[2026-05-08T02:44:35.720Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T02:44:35.725Z] [INFO] ✅ kick chargée
+[2026-05-08T02:44:35.730Z] [INFO] ✅ lock chargée
+[2026-05-08T02:44:35.736Z] [INFO] ✅ mute chargée
+[2026-05-08T02:44:35.741Z] [INFO] ✅ nick chargée
+[2026-05-08T02:44:35.747Z] [INFO] ✅ nuke chargée
+[2026-05-08T02:44:35.751Z] [INFO] ✅ roleadd chargée
+[2026-05-08T02:44:35.755Z] [INFO] ✅ roleremove chargée
+[2026-05-08T02:44:35.761Z] [INFO] ✅ slowmode chargée
+[2026-05-08T02:44:35.766Z] [INFO] ✅ unban chargée
+[2026-05-08T02:44:35.771Z] [INFO] ✅ unlock chargée
+[2026-05-08T02:44:35.776Z] [INFO] ✅ unmute chargée
+[2026-05-08T02:44:35.781Z] [INFO] ✅ warn chargée
+[2026-05-08T02:44:35.785Z] [INFO] ✅ warnings chargée
+[2026-05-08T02:44:35.791Z] [INFO] ✅ lyrics chargée
+[2026-05-08T02:44:35.797Z] [INFO] ✅ music chargée
+[2026-05-08T02:44:35.801Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T02:44:35.806Z] [INFO] ✅ anime chargée
+[2026-05-08T02:44:35.811Z] [INFO] ✅ calculator chargée
+[2026-05-08T02:44:35.816Z] [INFO] ✅ crypto chargée
+[2026-05-08T02:44:35.821Z] [INFO] ✅ image chargée
+[2026-05-08T02:44:35.825Z] [INFO] ✅ manga chargée
+[2026-05-08T02:44:35.831Z] [INFO] ✅ news chargée
+[2026-05-08T02:44:35.836Z] [INFO] ✅ profile chargée
+[2026-05-08T02:44:35.841Z] [INFO] ✅ setup chargée
+[2026-05-08T02:44:35.846Z] [INFO] ✅ translate chargée
+[2026-05-08T02:44:35.850Z] [INFO] ✅ weather chargée
+[2026-05-08T02:44:35.855Z] [INFO] ✅ afk chargée
+[2026-05-08T02:44:35.861Z] [INFO] ✅ confess chargée
+[2026-05-08T02:44:35.866Z] [INFO] ✅ cry chargée
+[2026-05-08T02:44:35.871Z] [INFO] ✅ divorce chargée
+[2026-05-08T02:44:35.876Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T02:44:35.881Z] [INFO] ✅ hug chargée
+[2026-05-08T02:44:35.886Z] [INFO] ✅ kiss chargée
+[2026-05-08T02:44:35.891Z] [INFO] ✅ laugh chargée
+[2026-05-08T02:44:35.897Z] [INFO] ✅ marry chargée
+[2026-05-08T02:44:35.902Z] [INFO] ✅ pat chargée
+[2026-05-08T02:44:35.907Z] [INFO] ✅ ship chargée
+[2026-05-08T02:44:35.912Z] [INFO] ✅ slap chargée
+[2026-05-08T02:44:35.917Z] [INFO] ✅ snipe chargée
+[2026-05-08T02:44:35.922Z] [INFO] ✅ suggest chargée
+[2026-05-08T02:44:35.929Z] [INFO] ✅ close chargée
+[2026-05-08T02:44:35.934Z] [INFO] ✅ ticket chargée
+[2026-05-08T02:44:35.939Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T02:44:35.941Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T02:44:36.832Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-08T02:50:35.225Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-08T02:50:35.239Z] [INFO] ✅ balance chargée
+[2026-05-08T02:50:35.247Z] [INFO] ✅ buy chargée
+[2026-05-08T02:50:35.253Z] [INFO] ✅ crime chargée
+[2026-05-08T02:50:35.260Z] [INFO] ✅ daily chargée
+[2026-05-08T02:50:35.266Z] [INFO] ✅ gamble chargée
+[2026-05-08T02:50:35.270Z] [INFO] ✅ inventory chargée
+[2026-05-08T02:50:35.275Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T02:50:35.282Z] [INFO] ✅ level chargée
+[2026-05-08T02:50:35.286Z] [INFO] ✅ pay chargée
+[2026-05-08T02:50:35.292Z] [INFO] ✅ rank chargée
+[2026-05-08T02:50:35.298Z] [INFO] ✅ rob chargée
+[2026-05-08T02:50:35.304Z] [INFO] ✅ sell chargée
+[2026-05-08T02:50:35.309Z] [INFO] ✅ shop chargée
+[2026-05-08T02:50:35.314Z] [INFO] ✅ work chargée
+[2026-05-08T02:50:35.320Z] [INFO] ✅ 8ball chargée
+[2026-05-08T02:50:35.326Z] [INFO] ✅ blackjack chargée
+[2026-05-08T02:50:35.334Z] [INFO] ✅ coinflip chargée
+[2026-05-08T02:50:35.340Z] [INFO] ✅ dare chargée
+[2026-05-08T02:50:35.344Z] [INFO] ✅ fact chargée
+[2026-05-08T02:50:35.348Z] [INFO] ✅ giveaway chargée
+[2026-05-08T02:50:35.352Z] [INFO] ✅ hangman chargée
+[2026-05-08T02:50:35.357Z] [INFO] ✅ joke chargée
+[2026-05-08T02:50:35.362Z] [INFO] ✅ meme chargée
+[2026-05-08T02:50:35.367Z] [INFO] ✅ quote chargée
+[2026-05-08T02:50:35.372Z] [INFO] ✅ reroll chargée
+[2026-05-08T02:50:35.377Z] [INFO] ✅ roulette chargée
+[2026-05-08T02:50:35.383Z] [INFO] ✅ rps chargée
+[2026-05-08T02:50:35.388Z] [INFO] ✅ slots chargée
+[2026-05-08T02:50:35.393Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T02:50:35.399Z] [INFO] ✅ truth chargée
+[2026-05-08T02:50:35.405Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T02:50:35.411Z] [INFO] ✅ avatar chargée
+[2026-05-08T02:50:35.415Z] [INFO] ✅ banner chargée
+[2026-05-08T02:50:35.420Z] [INFO] ✅ botinfo chargée
+[2026-05-08T02:50:35.425Z] [INFO] ✅ help chargée
+[2026-05-08T02:50:35.431Z] [INFO] ✅ invite chargée
+[2026-05-08T02:50:35.436Z] [INFO] ✅ ping chargée
+[2026-05-08T02:50:35.441Z] [INFO] ✅ roles chargée
+[2026-05-08T02:50:35.448Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T02:50:35.452Z] [INFO] ✅ support chargée
+[2026-05-08T02:50:35.456Z] [INFO] ✅ userinfo chargée
+[2026-05-08T02:50:35.461Z] [INFO] ✅ countdown chargée
+[2026-05-08T02:50:35.467Z] [INFO] ✅ remind chargée
+[2026-05-08T02:50:35.471Z] [INFO] ✅ timer chargée
+[2026-05-08T02:50:35.476Z] [INFO] ✅ ban chargée
+[2026-05-08T02:50:35.482Z] [INFO] ✅ clear chargée
+[2026-05-08T02:50:35.486Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T02:50:35.492Z] [INFO] ✅ kick chargée
+[2026-05-08T02:50:35.499Z] [INFO] ✅ lock chargée
+[2026-05-08T02:50:35.503Z] [INFO] ✅ mute chargée
+[2026-05-08T02:50:35.508Z] [INFO] ✅ nick chargée
+[2026-05-08T02:50:35.514Z] [INFO] ✅ nuke chargée
+[2026-05-08T02:50:35.518Z] [INFO] ✅ roleadd chargée
+[2026-05-08T02:50:35.523Z] [INFO] ✅ roleremove chargée
+[2026-05-08T02:50:35.529Z] [INFO] ✅ slowmode chargée
+[2026-05-08T02:50:35.533Z] [INFO] ✅ unban chargée
+[2026-05-08T02:50:35.537Z] [INFO] ✅ unlock chargée
+[2026-05-08T02:50:35.543Z] [INFO] ✅ unmute chargée
+[2026-05-08T02:50:35.548Z] [INFO] ✅ warn chargée
+[2026-05-08T02:50:35.552Z] [INFO] ✅ warnings chargée
+[2026-05-08T02:50:35.559Z] [INFO] ✅ lyrics chargée
+[2026-05-08T02:50:35.565Z] [INFO] ✅ music chargée
+[2026-05-08T02:50:35.569Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T02:50:35.575Z] [INFO] ✅ anime chargée
+[2026-05-08T02:50:35.580Z] [INFO] ✅ calculator chargée
+[2026-05-08T02:50:35.584Z] [INFO] ✅ crypto chargée
+[2026-05-08T02:50:35.589Z] [INFO] ✅ image chargée
+[2026-05-08T02:50:35.593Z] [INFO] ✅ manga chargée
+[2026-05-08T02:50:35.599Z] [INFO] ✅ news chargée
+[2026-05-08T02:50:35.604Z] [INFO] ✅ profile chargée
+[2026-05-08T02:50:35.608Z] [INFO] ✅ setup chargée
+[2026-05-08T02:50:35.613Z] [INFO] ✅ translate chargée
+[2026-05-08T02:50:35.619Z] [INFO] ✅ weather chargée
+[2026-05-08T02:50:35.625Z] [INFO] ✅ afk chargée
+[2026-05-08T02:50:35.631Z] [INFO] ✅ confess chargée
+[2026-05-08T02:50:35.637Z] [INFO] ✅ cry chargée
+[2026-05-08T02:50:35.642Z] [INFO] ✅ divorce chargée
+[2026-05-08T02:50:35.646Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T02:50:35.651Z] [INFO] ✅ hug chargée
+[2026-05-08T02:50:35.656Z] [INFO] ✅ kiss chargée
+[2026-05-08T02:50:35.660Z] [INFO] ✅ laugh chargée
+[2026-05-08T02:50:35.666Z] [INFO] ✅ marry chargée
+[2026-05-08T02:50:35.672Z] [INFO] ✅ pat chargée
+[2026-05-08T02:50:35.679Z] [INFO] ✅ ship chargée
+[2026-05-08T02:50:35.683Z] [INFO] ✅ slap chargée
+[2026-05-08T02:50:35.687Z] [INFO] ✅ snipe chargée
+[2026-05-08T02:50:35.693Z] [INFO] ✅ suggest chargée
+[2026-05-08T02:50:35.700Z] [INFO] ✅ close chargée
+[2026-05-08T02:50:35.706Z] [INFO] ✅ ticket chargée
+[2026-05-08T02:50:35.713Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T02:50:35.716Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T02:50:36.473Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-08T23:21:21.448Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-08T23:21:21.459Z] [INFO] ✅ balance chargée
+[2026-05-08T23:21:21.466Z] [INFO] ✅ buy chargée
+[2026-05-08T23:21:21.470Z] [INFO] ✅ crime chargée
+[2026-05-08T23:21:21.479Z] [INFO] ✅ daily chargée
+[2026-05-08T23:21:21.485Z] [INFO] ✅ gamble chargée
+[2026-05-08T23:21:21.490Z] [INFO] ✅ inventory chargée
+[2026-05-08T23:21:21.497Z] [INFO] ✅ leaderboard chargée
+[2026-05-08T23:21:21.502Z] [INFO] ✅ level chargée
+[2026-05-08T23:21:21.507Z] [INFO] ✅ pay chargée
+[2026-05-08T23:21:21.514Z] [INFO] ✅ rank chargée
+[2026-05-08T23:21:21.519Z] [INFO] ✅ rob chargée
+[2026-05-08T23:21:21.523Z] [INFO] ✅ sell chargée
+[2026-05-08T23:21:21.532Z] [INFO] ✅ shop chargée
+[2026-05-08T23:21:21.539Z] [INFO] ✅ work chargée
+[2026-05-08T23:21:21.549Z] [INFO] ✅ 8ball chargée
+[2026-05-08T23:21:21.555Z] [INFO] ✅ blackjack chargée
+[2026-05-08T23:21:21.562Z] [INFO] ✅ coinflip chargée
+[2026-05-08T23:21:21.568Z] [INFO] ✅ dare chargée
+[2026-05-08T23:21:21.573Z] [INFO] ✅ fact chargée
+[2026-05-08T23:21:21.579Z] [INFO] ✅ giveaway chargée
+[2026-05-08T23:21:21.585Z] [INFO] ✅ hangman chargée
+[2026-05-08T23:21:21.590Z] [INFO] ✅ joke chargée
+[2026-05-08T23:21:21.597Z] [INFO] ✅ meme chargée
+[2026-05-08T23:21:21.603Z] [INFO] ✅ quote chargée
+[2026-05-08T23:21:21.611Z] [INFO] ✅ reroll chargée
+[2026-05-08T23:21:21.617Z] [INFO] ✅ roulette chargée
+[2026-05-08T23:21:21.623Z] [INFO] ✅ rps chargée
+[2026-05-08T23:21:21.630Z] [INFO] ✅ slots chargée
+[2026-05-08T23:21:21.636Z] [INFO] ✅ tictactoe chargée
+[2026-05-08T23:21:21.643Z] [INFO] ✅ truth chargée
+[2026-05-08T23:21:21.649Z] [INFO] ✅ wouldyourather chargée
+[2026-05-08T23:21:21.654Z] [INFO] ✅ avatar chargée
+[2026-05-08T23:21:21.661Z] [INFO] ✅ banner chargée
+[2026-05-08T23:21:21.666Z] [INFO] ✅ botinfo chargée
+[2026-05-08T23:21:21.670Z] [INFO] ✅ help chargée
+[2026-05-08T23:21:21.676Z] [INFO] ✅ invite chargée
+[2026-05-08T23:21:21.683Z] [INFO] ✅ ping chargée
+[2026-05-08T23:21:21.689Z] [INFO] ✅ roles chargée
+[2026-05-08T23:21:21.696Z] [INFO] ✅ serverinfo chargée
+[2026-05-08T23:21:21.701Z] [INFO] ✅ support chargée
+[2026-05-08T23:21:21.706Z] [INFO] ✅ userinfo chargée
+[2026-05-08T23:21:21.716Z] [INFO] ✅ countdown chargée
+[2026-05-08T23:21:21.720Z] [INFO] ✅ remind chargée
+[2026-05-08T23:21:21.726Z] [INFO] ✅ timer chargée
+[2026-05-08T23:21:21.733Z] [INFO] ✅ ban chargée
+[2026-05-08T23:21:21.738Z] [INFO] ✅ clear chargée
+[2026-05-08T23:21:21.745Z] [INFO] ✅ clearwarns chargée
+[2026-05-08T23:21:21.750Z] [INFO] ✅ kick chargée
+[2026-05-08T23:21:21.754Z] [INFO] ✅ lock chargée
+[2026-05-08T23:21:21.758Z] [INFO] ✅ mute chargée
+[2026-05-08T23:21:21.765Z] [INFO] ✅ nick chargée
+[2026-05-08T23:21:21.769Z] [INFO] ✅ nuke chargée
+[2026-05-08T23:21:21.773Z] [INFO] ✅ roleadd chargée
+[2026-05-08T23:21:21.780Z] [INFO] ✅ roleremove chargée
+[2026-05-08T23:21:21.785Z] [INFO] ✅ slowmode chargée
+[2026-05-08T23:21:21.789Z] [INFO] ✅ unban chargée
+[2026-05-08T23:21:21.796Z] [INFO] ✅ unlock chargée
+[2026-05-08T23:21:21.802Z] [INFO] ✅ unmute chargée
+[2026-05-08T23:21:21.807Z] [INFO] ✅ warn chargée
+[2026-05-08T23:21:21.815Z] [INFO] ✅ warnings chargée
+[2026-05-08T23:21:21.820Z] [INFO] ✅ lyrics chargée
+[2026-05-08T23:21:21.824Z] [INFO] ✅ music chargée
+[2026-05-08T23:21:21.830Z] [INFO] ✅ nowplaying chargée
+[2026-05-08T23:21:21.836Z] [INFO] ✅ anime chargée
+[2026-05-08T23:21:21.840Z] [INFO] ✅ calculator chargée
+[2026-05-08T23:21:21.848Z] [INFO] ✅ crypto chargée
+[2026-05-08T23:21:21.853Z] [INFO] ✅ image chargée
+[2026-05-08T23:21:21.857Z] [INFO] ✅ manga chargée
+[2026-05-08T23:21:21.864Z] [INFO] ✅ news chargée
+[2026-05-08T23:21:21.868Z] [INFO] ✅ profile chargée
+[2026-05-08T23:21:21.872Z] [INFO] ✅ setup chargée
+[2026-05-08T23:21:21.879Z] [INFO] ✅ translate chargée
+[2026-05-08T23:21:21.884Z] [INFO] ✅ weather chargée
+[2026-05-08T23:21:21.888Z] [INFO] ✅ afk chargée
+[2026-05-08T23:21:21.895Z] [INFO] ✅ confess chargée
+[2026-05-08T23:21:21.899Z] [INFO] ✅ cry chargée
+[2026-05-08T23:21:21.903Z] [INFO] ✅ divorce chargée
+[2026-05-08T23:21:21.906Z] [INFO] ✅ editsnipe chargée
+[2026-05-08T23:21:21.912Z] [INFO] ✅ hug chargée
+[2026-05-08T23:21:21.917Z] [INFO] ✅ kiss chargée
+[2026-05-08T23:21:21.921Z] [INFO] ✅ laugh chargée
+[2026-05-08T23:21:21.924Z] [INFO] ✅ marry chargée
+[2026-05-08T23:21:21.930Z] [INFO] ✅ pat chargée
+[2026-05-08T23:21:21.934Z] [INFO] ✅ ship chargée
+[2026-05-08T23:21:21.938Z] [INFO] ✅ slap chargée
+[2026-05-08T23:21:21.944Z] [INFO] ✅ snipe chargée
+[2026-05-08T23:21:21.949Z] [INFO] ✅ suggest chargée
+[2026-05-08T23:21:21.952Z] [INFO] ✅ close chargée
+[2026-05-08T23:21:21.956Z] [INFO] ✅ ticket chargée
+[2026-05-08T23:21:21.962Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-08T23:21:21.968Z] [INFO] 📡 Event chargé: ready
+[2026-05-08T23:21:22.859Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-09T00:52:24.216Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-09T00:52:24.228Z] [INFO] ✅ balance chargée
+[2026-05-09T00:52:24.233Z] [INFO] ✅ buy chargée
+[2026-05-09T00:52:24.241Z] [INFO] ✅ crime chargée
+[2026-05-09T00:52:24.246Z] [INFO] ✅ daily chargée
+[2026-05-09T00:52:24.253Z] [INFO] ✅ gamble chargée
+[2026-05-09T00:52:24.259Z] [INFO] ✅ inventory chargée
+[2026-05-09T00:52:24.263Z] [INFO] ✅ leaderboard chargée
+[2026-05-09T00:52:24.268Z] [INFO] ✅ level chargée
+[2026-05-09T00:52:24.276Z] [INFO] ✅ pay chargée
+[2026-05-09T00:52:24.281Z] [INFO] ✅ rank chargée
+[2026-05-09T00:52:24.284Z] [INFO] ✅ rob chargée
+[2026-05-09T00:52:24.293Z] [INFO] ✅ sell chargée
+[2026-05-09T00:52:24.297Z] [INFO] ✅ shop chargée
+[2026-05-09T00:52:24.301Z] [INFO] ✅ work chargée
+[2026-05-09T00:52:24.309Z] [INFO] ✅ 8ball chargée
+[2026-05-09T00:52:24.313Z] [INFO] ✅ blackjack chargée
+[2026-05-09T00:52:24.317Z] [INFO] ✅ coinflip chargée
+[2026-05-09T00:52:24.326Z] [INFO] ✅ dare chargée
+[2026-05-09T00:52:24.330Z] [INFO] ✅ fact chargée
+[2026-05-09T00:52:24.334Z] [INFO] ✅ giveaway chargée
+[2026-05-09T00:52:24.339Z] [INFO] ✅ hangman chargée
+[2026-05-09T00:52:24.343Z] [INFO] ✅ joke chargée
+[2026-05-09T00:52:24.346Z] [INFO] ✅ meme chargée
+[2026-05-09T00:52:24.350Z] [INFO] ✅ quote chargée
+[2026-05-09T00:52:24.356Z] [INFO] ✅ reroll chargée
+[2026-05-09T00:52:24.360Z] [INFO] ✅ roulette chargée
+[2026-05-09T00:52:24.364Z] [INFO] ✅ rps chargée
+[2026-05-09T00:52:24.368Z] [INFO] ✅ slots chargée
+[2026-05-09T00:52:24.373Z] [INFO] ✅ tictactoe chargée
+[2026-05-09T00:52:24.377Z] [INFO] ✅ truth chargée
+[2026-05-09T00:52:24.381Z] [INFO] ✅ wouldyourather chargée
+[2026-05-09T00:52:24.385Z] [INFO] ✅ avatar chargée
+[2026-05-09T00:52:24.391Z] [INFO] ✅ banner chargée
+[2026-05-09T00:52:24.394Z] [INFO] ✅ botinfo chargée
+[2026-05-09T00:52:24.398Z] [INFO] ✅ help chargée
+[2026-05-09T00:52:24.401Z] [INFO] ✅ invite chargée
+[2026-05-09T00:52:24.407Z] [INFO] ✅ ping chargée
+[2026-05-09T00:52:24.410Z] [INFO] ✅ roles chargée
+[2026-05-09T00:52:24.413Z] [INFO] ✅ serverinfo chargée
+[2026-05-09T00:52:24.416Z] [INFO] ✅ support chargée
+[2026-05-09T00:52:24.422Z] [INFO] ✅ userinfo chargée
+[2026-05-09T00:52:24.427Z] [INFO] ✅ countdown chargée
+[2026-05-09T00:52:24.431Z] [INFO] ✅ remind chargée
+[2026-05-09T00:52:24.434Z] [INFO] ✅ timer chargée
+[2026-05-09T00:52:24.441Z] [INFO] ✅ ban chargée
+[2026-05-09T00:52:24.445Z] [INFO] ✅ clear chargée
+[2026-05-09T00:52:24.448Z] [INFO] ✅ clearwarns chargée
+[2026-05-09T00:52:24.452Z] [INFO] ✅ kick chargée
+[2026-05-09T00:52:24.458Z] [INFO] ✅ lock chargée
+[2026-05-09T00:52:24.462Z] [INFO] ✅ mute chargée
+[2026-05-09T00:52:24.466Z] [INFO] ✅ nick chargée
+[2026-05-09T00:52:24.472Z] [INFO] ✅ nuke chargée
+[2026-05-09T00:52:24.476Z] [INFO] ✅ roleadd chargée
+[2026-05-09T00:52:24.480Z] [INFO] ✅ roleremove chargée
+[2026-05-09T00:52:24.483Z] [INFO] ✅ slowmode chargée
+[2026-05-09T00:52:24.489Z] [INFO] ✅ unban chargée
+[2026-05-09T00:52:24.493Z] [INFO] ✅ unlock chargée
+[2026-05-09T00:52:24.496Z] [INFO] ✅ unmute chargée
+[2026-05-09T00:52:24.500Z] [INFO] ✅ warn chargée
+[2026-05-09T00:52:24.506Z] [INFO] ✅ warnings chargée
+[2026-05-09T00:52:24.511Z] [INFO] ✅ lyrics chargée
+[2026-05-09T00:52:24.515Z] [INFO] ✅ music chargée
+[2026-05-09T00:52:24.520Z] [INFO] ✅ nowplaying chargée
+[2026-05-09T00:52:24.525Z] [INFO] ✅ anime chargée
+[2026-05-09T00:52:24.529Z] [INFO] ✅ calculator chargée
+[2026-05-09T00:52:24.532Z] [INFO] ✅ crypto chargée
+[2026-05-09T00:52:24.539Z] [INFO] ✅ image chargée
+[2026-05-09T00:52:24.543Z] [INFO] ✅ manga chargée
+[2026-05-09T00:52:24.546Z] [INFO] ✅ news chargée
+[2026-05-09T00:52:24.549Z] [INFO] ✅ profile chargée
+[2026-05-09T00:52:24.555Z] [INFO] ✅ setup chargée
+[2026-05-09T00:52:24.559Z] [INFO] ✅ translate chargée
+[2026-05-09T00:52:24.562Z] [INFO] ✅ weather chargée
+[2026-05-09T00:52:24.565Z] [INFO] ✅ afk chargée
+[2026-05-09T00:52:24.572Z] [INFO] ✅ confess chargée
+[2026-05-09T00:52:24.575Z] [INFO] ✅ cry chargée
+[2026-05-09T00:52:24.579Z] [INFO] ✅ divorce chargée
+[2026-05-09T00:52:24.582Z] [INFO] ✅ editsnipe chargée
+[2026-05-09T00:52:24.588Z] [INFO] ✅ hug chargée
+[2026-05-09T00:52:24.593Z] [INFO] ✅ kiss chargée
+[2026-05-09T00:52:24.596Z] [INFO] ✅ laugh chargée
+[2026-05-09T00:52:24.600Z] [INFO] ✅ marry chargée
+[2026-05-09T00:52:24.606Z] [INFO] ✅ pat chargée
+[2026-05-09T00:52:24.610Z] [INFO] ✅ ship chargée
+[2026-05-09T00:52:24.614Z] [INFO] ✅ slap chargée
+[2026-05-09T00:52:24.617Z] [INFO] ✅ snipe chargée
+[2026-05-09T00:52:24.623Z] [INFO] ✅ suggest chargée
+[2026-05-09T00:52:24.626Z] [INFO] ✅ close chargée
+[2026-05-09T00:52:24.631Z] [INFO] ✅ ticket chargée
+[2026-05-09T00:52:24.634Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-09T00:52:24.638Z] [INFO] 📡 Event chargé: ready
+[2026-05-09T00:52:25.463Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
+[2026-05-09T00:55:59.504Z] [ERROR] Erreur de chargement commande {"err":{"name":"TransformError"},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\help.ts"}
+[2026-05-09T00:55:59.510Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\admin\\setup.js"}
+[2026-05-09T00:55:59.513Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\anime\\anime.js"}
+[2026-05-09T00:55:59.517Z] [INFO] ✅ balance chargée
+[2026-05-09T00:55:59.518Z] [INFO] ✅ balance chargée
+[2026-05-09T00:55:59.523Z] [INFO] ✅ buy chargée
+[2026-05-09T00:55:59.529Z] [INFO] ✅ crime chargée
+[2026-05-09T00:55:59.534Z] [INFO] ✅ daily chargée
+[2026-05-09T00:55:59.537Z] [INFO] ✅ gamble chargée
+[2026-05-09T00:55:59.542Z] [INFO] ✅ inventory chargée
+[2026-05-09T00:55:59.546Z] [INFO] ✅ leaderboard chargée
+[2026-05-09T00:55:59.550Z] [INFO] ✅ level chargée
+[2026-05-09T00:55:59.553Z] [INFO] ✅ pay chargée
+[2026-05-09T00:55:59.560Z] [INFO] ✅ rank chargée
+[2026-05-09T00:55:59.564Z] [INFO] ✅ rob chargée
+[2026-05-09T00:55:59.568Z] [INFO] ✅ sell chargée
+[2026-05-09T00:55:59.572Z] [INFO] ✅ shop chargée
+[2026-05-09T00:55:59.577Z] [INFO] ✅ work chargée
+[2026-05-09T00:55:59.580Z] [INFO] ✅ 8ball chargée
+[2026-05-09T00:55:59.581Z] [INFO] ✅ 8ball chargée
+[2026-05-09T00:55:59.584Z] [INFO] ✅ blackjack chargée
+[2026-05-09T00:55:59.587Z] [INFO] ✅ coinflip chargée
+[2026-05-09T00:55:59.593Z] [INFO] ✅ dare chargée
+[2026-05-09T00:55:59.596Z] [INFO] ✅ fact chargée
+[2026-05-09T00:55:59.600Z] [INFO] ✅ giveaway chargée
+[2026-05-09T00:55:59.603Z] [INFO] ✅ hangman chargée
+[2026-05-09T00:55:59.608Z] [INFO] ✅ joke chargée
+[2026-05-09T00:55:59.612Z] [INFO] ✅ meme chargée
+[2026-05-09T00:55:59.615Z] [INFO] ✅ quote chargée
+[2026-05-09T00:55:59.619Z] [INFO] ✅ reroll chargée
+[2026-05-09T00:55:59.624Z] [INFO] ✅ roulette chargée
+[2026-05-09T00:55:59.630Z] [INFO] ✅ rps chargée
+[2026-05-09T00:55:59.633Z] [INFO] ✅ slots chargée
+[2026-05-09T00:55:59.637Z] [INFO] ✅ tictactoe chargée
+[2026-05-09T00:55:59.643Z] [INFO] ✅ truth chargée
+[2026-05-09T00:55:59.647Z] [INFO] ✅ wouldyourather chargée
+[2026-05-09T00:55:59.651Z] [INFO] ✅ avatar chargée
+[2026-05-09T00:55:59.654Z] [INFO] ✅ banner chargée
+[2026-05-09T00:55:59.661Z] [INFO] ✅ botinfo chargée
+[2026-05-09T00:55:59.667Z] [INFO] ✅ help chargée
+[2026-05-09T00:55:59.671Z] [INFO] ✅ invite chargée
+[2026-05-09T00:55:59.677Z] [INFO] ✅ ping chargée
+[2026-05-09T00:55:59.680Z] [INFO] ✅ roles chargée
+[2026-05-09T00:55:59.683Z] [INFO] ✅ serverinfo chargée
+[2026-05-09T00:55:59.687Z] [INFO] ✅ support chargée
+[2026-05-09T00:55:59.692Z] [INFO] ✅ userinfo chargée
+[2026-05-09T00:55:59.696Z] [INFO] ✅ countdown chargée
+[2026-05-09T00:55:59.700Z] [INFO] ✅ remind chargée
+[2026-05-09T00:55:59.703Z] [INFO] ✅ timer chargée
+[2026-05-09T00:55:59.707Z] [INFO] ✅ ban chargée
+[2026-05-09T00:55:59.710Z] [INFO] ✅ ban chargée
+[2026-05-09T00:55:59.712Z] [INFO] ✅ clear chargée
+[2026-05-09T00:55:59.714Z] [INFO] ✅ clear chargée
+[2026-05-09T00:55:59.717Z] [INFO] ✅ clearwarns chargée
+[2026-05-09T00:55:59.718Z] [INFO] ✅ clearwarns chargée
+[2026-05-09T00:55:59.720Z] [INFO] ✅ kick chargée
+[2026-05-09T00:55:59.722Z] [INFO] ✅ kick chargée
+[2026-05-09T00:55:59.726Z] [INFO] ✅ lock chargée
+[2026-05-09T00:55:59.729Z] [INFO] ✅ lock chargée
+[2026-05-09T00:55:59.731Z] [INFO] ✅ mute chargée
+[2026-05-09T00:55:59.733Z] [INFO] ✅ mute chargée
+[2026-05-09T00:55:59.736Z] [INFO] ✅ nick chargée
+[2026-05-09T00:55:59.738Z] [INFO] ✅ nuke chargée
+[2026-05-09T00:55:59.742Z] [INFO] ✅ nuke chargée
+[2026-05-09T00:55:59.746Z] [INFO] ✅ roleadd chargée
+[2026-05-09T00:55:59.750Z] [INFO] ✅ roleremove chargée
+[2026-05-09T00:55:59.752Z] [INFO] ✅ slowmode chargée
+[2026-05-09T00:55:59.753Z] [INFO] ✅ slowmode chargée
+[2026-05-09T00:55:59.756Z] [INFO] ✅ unban chargée
+[2026-05-09T00:55:59.759Z] [INFO] ✅ unban chargée
+[2026-05-09T00:55:59.763Z] [INFO] ✅ unlock chargée
+[2026-05-09T00:55:59.765Z] [INFO] ✅ unlock chargée
+[2026-05-09T00:55:59.767Z] [INFO] ✅ unmute chargée
+[2026-05-09T00:55:59.768Z] [INFO] ✅ unmute chargée
+[2026-05-09T00:55:59.770Z] [INFO] ✅ warn chargée
+[2026-05-09T00:55:59.772Z] [INFO] ✅ warn chargée
+[2026-05-09T00:55:59.777Z] [INFO] ✅ warnings chargée
+[2026-05-09T00:55:59.779Z] [INFO] ✅ warnings chargée
+[2026-05-09T00:55:59.782Z] [INFO] ✅ lyrics chargée
+[2026-05-09T00:55:59.785Z] [INFO] ✅ music chargée
+[2026-05-09T00:55:59.788Z] [INFO] ✅ nowplaying chargée
+[2026-05-09T00:55:59.793Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\music\\play.js"}
+[2026-05-09T00:55:59.798Z] [INFO] ✅ anime chargée
+[2026-05-09T00:55:59.801Z] [INFO] ✅ calculator chargée
+[2026-05-09T00:55:59.804Z] [INFO] ✅ crypto chargée
+[2026-05-09T00:55:59.805Z] [INFO] ✅ crypto chargée
+[2026-05-09T00:55:59.811Z] [INFO] ✅ image chargée
+[2026-05-09T00:55:59.815Z] [INFO] ✅ manga chargée
+[2026-05-09T00:55:59.818Z] [INFO] ✅ news chargée
+[2026-05-09T00:55:59.821Z] [INFO] ✅ profile chargée
+[2026-05-09T00:55:59.828Z] [INFO] ✅ setup chargée
+[2026-05-09T00:55:59.832Z] [INFO] ✅ translate chargée
+[2026-05-09T00:55:59.835Z] [INFO] ✅ weather chargée
+[2026-05-09T00:55:59.842Z] [INFO] ✅ afk chargée
+[2026-05-09T00:55:59.846Z] [INFO] ✅ confess chargée
+[2026-05-09T00:55:59.850Z] [INFO] ✅ cry chargée
+[2026-05-09T00:55:59.853Z] [INFO] ✅ divorce chargée
+[2026-05-09T00:55:59.859Z] [INFO] ✅ editsnipe chargée
+[2026-05-09T00:55:59.863Z] [INFO] ✅ hug chargée
+[2026-05-09T00:55:59.866Z] [INFO] ✅ kiss chargée
+[2026-05-09T00:55:59.869Z] [INFO] ✅ laugh chargée
+[2026-05-09T00:55:59.875Z] [INFO] ✅ marry chargée
+[2026-05-09T00:55:59.878Z] [INFO] ✅ pat chargée
+[2026-05-09T00:55:59.882Z] [INFO] ✅ ship chargée
+[2026-05-09T00:55:59.885Z] [INFO] ✅ slap chargée
+[2026-05-09T00:55:59.888Z] [INFO] ✅ snipe chargée
+[2026-05-09T00:55:59.894Z] [INFO] ✅ suggest chargée
+[2026-05-09T00:55:59.899Z] [INFO] ✅ close chargée
+[2026-05-09T00:55:59.902Z] [INFO] ✅ ticket chargée
+[2026-05-09T00:55:59.904Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\avatar.js"}
+[2026-05-09T00:55:59.910Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\banner.js"}
+[2026-05-09T00:55:59.912Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\help.js"}
+[2026-05-09T00:55:59.915Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\invite.js"}
+[2026-05-09T00:55:59.921Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\roles.js"}
+[2026-05-09T00:55:59.925Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\serverinfo.js"}
+[2026-05-09T00:55:59.928Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\support.js"}
+[2026-05-09T00:55:59.931Z] [ERROR] Erreur de chargement commande {"err":{},"file":"C:\\Users\\youss\\OneDrive\\Desktop\\new-bot\\src\\commands\\utility\\userinfo.js"}
+[2026-05-09T00:55:59.934Z] [INFO] 📡 Event chargé: interactionCreate
+[2026-05-09T00:55:59.935Z] [INFO] 📡 Event chargé: ready
+[2026-05-09T00:56:00.798Z] [INFO] 🤖 Bot démarré avec le préfixe "!" et 89 commandes !
